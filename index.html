@@ -277,7 +277,8 @@
       }
     }
     var ph = document.createElement("div"); ph.className = "ph";
-    ph.style.cssText = "left:120.1px;top:184.9px;width:237.8px;height:306.7px";
+    var pbx = (d.paper_qr && d.paper_qr.photo_box) || [1.201, 1.849, 2.378, 3.067];
+    ph.style.cssText = "left:" + (pbx[0] * 100) + "px;top:" + (pbx[1] * 100) + "px;width:" + (pbx[2] * 100) + "px;height:" + (pbx[3] * 100) + "px";
     if (d.photo) ph.innerHTML = '<img alt="" src="data:image/jpeg;base64,' + d.photo + '">';
     s.appendChild(ph);
     var wm = document.createElement("div"); wm.className = "wm"; wm.textContent = "BẢN XÁC MINH ĐIỆN TỬ"; s.appendChild(wm);
